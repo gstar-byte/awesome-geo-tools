@@ -14,6 +14,7 @@
 
 * [**GEOKit**](https://geokit.site) — All-in-one free, client-side toolkit for Generative Engine Optimization. Includes `llms.txt` generators, AI crawler permissions manager, JSON-LD Schema builders, and an instant AI Search Readiness Grader.
 * [**GEO/AEO Tracker**](https://github.com/danishashko/geo-aeo-tracker) — Open-source local-first AI visibility dashboard to track brand mentions across ChatGPT, Perplexity, and Gemini.
+* [**NotFair Plugin**](https://github.com/nowork-studio/notfair-plugin) — Open-source collection of 45 Agent Skills for SEO, GEO, paid media, analytics, and content, including a `geo-optimizer` workflow that audits and rewrites content for citation in ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews.
 
 ---
 
