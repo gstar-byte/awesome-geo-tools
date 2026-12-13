@@ -14,6 +14,7 @@
 
 * [**GEOKit**](https://geokit.site) — All-in-one free, client-side toolkit for Generative Engine Optimization. Includes `llms.txt` generators, AI crawler permissions manager, JSON-LD Schema builders, and an instant AI Search Readiness Grader.
 * [**GEO/AEO Tracker**](https://github.com/danishashko/geo-aeo-tracker) — Open-source local-first AI visibility dashboard to track brand mentions across ChatGPT, Perplexity, and Gemini.
+* [**Akii: SEO & AI Search Optimizer**](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO and AI search audits, structured data, `llms.txt`, and link checks.
 
 ---
 
