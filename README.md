@@ -52,6 +52,7 @@ LLMs extract entity relationships and verified facts directly from Schema.org ma
 * [**AI Readiness Checker**](https://geokit.site/tools/ai-readiness-checker) — Audit website headings, semantic HTML, metadata, and token readability score.
 * [**Citation Score Grader**](https://geokit.site/tools/citation-score) — Grade how likely your page content will be quoted as a primary source.
 * [**GEO Checklist**](https://geokit.site/tools/geo-checklist) — Comprehensive step-by-step developer checklist for GEO compliance.
+* [**Agent Ready**](https://makeagentready.tech/) — Check AI crawler access and machine-readable page content with a scored website audit.
 
 ---
 
